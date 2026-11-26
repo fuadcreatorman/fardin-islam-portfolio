@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fuadcreatorman.github.io/fardin-islam-portfolio/sitemap.xml
